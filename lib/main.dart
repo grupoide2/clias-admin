@@ -12,6 +12,7 @@ import 'package:telemedicina_web/pages/folleto_registro_page.dart';
 import 'package:telemedicina_web/pages/ubicaciones_admin_page.dart';
 import 'package:telemedicina_web/pages/catalogos_page.dart';
 import 'package:telemedicina_web/pages/recursos_page.dart';
+import 'package:telemedicina_web/pages/base_conocimiento_page.dart';
 import 'package:telemedicina_web/pages/dashboard_indicadores_page.dart';
 
 void main() {
@@ -54,6 +55,7 @@ class TelemedicinaWeb extends StatelessWidget {
         '/admin/folleto':    (_) => const FolletoRegistroPage(),
         '/admin/catalogos':  (_) => const CatalogosPage(),
         '/admin/recursos':   (_) => const RecursosPage(),
+        '/admin/base-conocimiento': (_) => const BaseConocimientoPage(),
         '/admin/dashboard':  (_) => const DashboardIndicadoresPage(),
       },
     );

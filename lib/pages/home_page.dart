@@ -43,6 +43,8 @@ const _menuAdmin = [
         'Ocupaciones y rangos de tiempo de examen', '/admin/catalogos'),
     _MenuItem(Icons.perm_media, 'Recursos multimedia',
         'Video de uso de la app y capturas del sitio web', '/admin/recursos'),
+    _MenuItem(Icons.menu_book, 'Base de conocimiento del chatbot',
+        'Guías validadas que usa el chatbot para responder', '/admin/base-conocimiento'),
   ]),
 ];
 
