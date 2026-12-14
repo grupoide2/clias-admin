@@ -280,8 +280,9 @@ class _BaseConocimientoPageState extends State<BaseConocimientoPage> {
           ),
           Wrap(spacing: 12, runSpacing: 12, children: [
             SizedBox(
-              width: 220,
+              width: 240,
               child: DropdownButtonFormField<String>(
+                isExpanded: true,
                 initialValue: _organismo,
                 decoration: const InputDecoration(labelText: 'Organismo *', border: OutlineInputBorder()),
                 items: _organismos.map((o) => DropdownMenuItem(value: o, child: Text(o))).toList(),
@@ -305,6 +306,7 @@ class _BaseConocimientoPageState extends State<BaseConocimientoPage> {
             SizedBox(
               width: 220,
               child: DropdownButtonFormField<String>(
+                isExpanded: true,
                 initialValue: _tipo,
                 decoration: const InputDecoration(labelText: 'Tipo', border: OutlineInputBorder()),
                 items: _tipos.map((t) => DropdownMenuItem(value: t, child: Text(t))).toList(),
@@ -314,6 +316,7 @@ class _BaseConocimientoPageState extends State<BaseConocimientoPage> {
             SizedBox(
               width: 300,
               child: DropdownButtonFormField<int>(
+                isExpanded: true,
                 initialValue: _nivel,
                 decoration: const InputDecoration(labelText: 'Nivel de autoridad *', border: OutlineInputBorder()),
                 items: _niveles.entries
